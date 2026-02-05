@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Fashion Martyr Grand Counseltation | Consulting & Advisory</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Fashion Martyr Grand Counseltation provides professional consulting services focused on creativity, brand development, and business strategy for fashion and creative enterprises.">
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #ffffff;
+      color: #111;
+      line-height: 1.6;
+    }
+    header {
+      padding: 70px 20px;
+      text-align: center;
+      border-bottom: 1px solid #ddd;
+    }
+    header h1 {
+      font-size: 2.4rem;
+      margin-bottom: 10px;
+    }
+    header p {
+      font-size: 1.1rem;
+      color: #444;
+    }
+    section {
+      max-width: 1100px;
+      margin: auto;
+      padding: 50px 20px;
+    }
+    h2 {
+      margin-bottom: 20px;
+    }
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 30px;
+    }
+    .box {
+      border: 1px solid #ddd;
+      padding: 20px;
+      background: #fafafa;
+    }
+    .box img {
+      width: 100%;
+      height: auto;
+      margin-bottom: 15px;
+      border-radius: 4px;
+    }
+    footer {
+      text-align: center;
+      padding: 25px 20px;
+      border-top: 1px solid #ddd;
+      font-size: 14px;
+      color: #555;
+    }
+    a {
+      color: #000;
+      text-decoration: underline;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Fashion Martyr Grand Counseltation</h1>
+  <p>Consulting • Creativity • Business Strategy</p>
+</header>
+
+<section>
+  <h2>About Us</h2>
+  <p>
+    Fashion Martyr Grand Counseltation is a professional consulting brand operated by
+    <strong>Fashion Martyr LLC</strong>. We provide strategic, creative, and business
+    advisory services for individuals and organizations within fashion, apparel,
+    and creativity-driven industries.
+  </p>
+</section>
+
+<section>
+  <h2>Consulting Services</h2>
+  <div class="services">
+    <div class="box">
+      <img src="images/group_meeting.png" alt="Creative Strategy Consulting">
+      <h3>Creative Strategy</h3>
+      <p>
+        Consulting focused on brand identity, creative direction, messaging,
+        and positioning for emerging and established brands.
+      </p>
+    </div>
+
+    <div class="box">
+      <img src="images/creative_session.png" alt="Clothing Line Consulting">
+      <h3>Clothing Line Consulting</h3>
+      <p>
+        Advisory services for clothing brands covering concept development,
+        brand structure, launch planning, and operational guidance.
+      </p>
+    </div>
+
+    <div class="box">
+      <img src="images/fashion_consulting.png" alt="Business Operations Consulting">
+      <h3>Business Operations</h3>
+      <p>
+        Guidance on business setup, workflow development, vendor coordination,
+        and scalable operational processes.
+      </p>
+    </div>
+
+    <div class="box">
+      <img src="images/consultation_session.png" alt="Brand Development Consulting">
+      <h3>Brand Development</h3>
+      <p>
+        Strategic consulting for long-term brand growth, customer experience,
+        and sustainable business practices.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Who We Work With</h2>
+  <p>
+    We work with independent creators, startups, and small businesses seeking
+    professional consulting support in fashion, apparel, and creative industries.
+  </p>
+</section>
+
+<section>
+  <h2>Contact</h2>
+  <p>
+    Email:
+    <a href="mailto:support@fashionmartyr.com">support@fashionmartyr.com</a>
+  </p>
+</section>
+
+<section>
+  <h2>Legal</h2>
+  <p>
+    Fashion Martyr Grand Counseltation is a consulting brand operated by
+    <strong>Fashion Martyr LLC</strong>, a single-member limited liability company
+    owned and operated by <strong>Demetrius Miles</strong> and registered in the
+    Commonwealth of Pennsylvania.
+  </p>
+</section>
+
+<footer>
+  © 2026 Fashion Martyr LLC. All rights reserved.
+</footer>
+
+</body>
+</html>
